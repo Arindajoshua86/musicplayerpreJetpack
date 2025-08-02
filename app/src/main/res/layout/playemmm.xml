@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/playermmmm"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <LinearLayout
+
+           android:background="@drawable/bggg1"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="47dp">
+
+            <LinearLayout
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.9"
+
+                >
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+
+                    >
+                    <TextView
+                        android:layout_marginStart="5dp"
+                        android:id="@+id/titlem"
+                        android:textColor="@color/greenfavour"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:singleLine="true"
+                        android:ellipsize="marquee"
+                        android:focusable="true"
+                        android:marqueeRepeatLimit="marquee_forever"
+                        android:alpha="0.8"
+
+                        />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:gravity="center"
+                    android:layout_width="0dp"
+                    android:layout_weight="0.6"
+                    android:layout_height="match_parent"
+                    >
+                    <TextView
+
+                        android:id="@+id/progresst"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="13sp"
+                        android:textColor="@color/white"
+                        />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/white"
+                        android:text="@string/slashme"
+                        android:textStyle="bold"
+                        />
+
+                    <TextView
+
+                        android:id="@+id/totalt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+
+                        />
+
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.39"
+                    >
+                    <RelativeLayout
+                        android:layout_marginStart="2dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+                        <ImageButton
+                            android:layout_alignParentStart="true"
+                            android:layout_marginTop="1dp"
+                            android:id="@+id/pause_playmode"
+
+                            android:layout_width="29dp"
+                            android:layout_height="29dp"
+                            android:background="@color/transparent"
+
+
+
+                            />
+
+                        <ImageView
+                            android:layout_alignParentEnd="true"
+                            android:id="@+id/cdddmode"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:layout_marginEnd="8dp"
+                            android:src="@drawable/cdd2" />
+
+
+
+                    </RelativeLayout>
+
+
+
+                </LinearLayout>
+
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.4"
+
+                >
+                <com.example.musict.ActualMiniSeekBar
+                    android:layout_marginTop="4dp"
+                    android:layout_marginStart="22dp"
+                    android:layout_width="370dp"
+                    android:layout_height="match_parent"
+                    android:id="@+id/seekplaymode"
+
+
+                    />
+
+            </LinearLayout>
+
+
+
+
+
+
+
+        </LinearLayout>
+
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+
+

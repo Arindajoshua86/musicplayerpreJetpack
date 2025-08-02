@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+
+    >
+    <LinearLayout
+        android:id="@+id/albumsortparent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/black"
+        tools:context=".DialogFragment2">
+        <LinearLayout
+            android:gravity="center"
+            android:id="@+id/albumsortDate"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/date2"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:gravity="center"
+            android:id="@+id/albumsortoldest"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/oldest"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:gravity="center"
+            android:id="@+id/albumsortaz"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/a_z"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/albumsortza"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="3dp"
+
+            android:gravity="center"
+            android:orientation="horizontal">
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/z_a"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+
+
+                />
+        </LinearLayout>
+
+        <LinearLayout
+
+            android:gravity="center"
+            android:id="@+id/albumsortsize"
+            android:layout_marginTop="3dp"
+
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/size2"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:gravity="center"
+            android:id="@+id/albumsortlongest"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+
+
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/longest"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:gravity="center"
+            android:id="@+id/albumsortshortest"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+
+
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/shortest"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:gravity="center"
+            android:id="@+id/albumsortalbum"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/sorty"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:gravity="center"
+            android:id="@+id/albumsortartist"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/u"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="15sp"
+
+
+                />
+        </LinearLayout>
+
+
+
+
+
+
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

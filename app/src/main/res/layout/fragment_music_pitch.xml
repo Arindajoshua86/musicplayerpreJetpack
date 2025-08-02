@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".MusicSpeedFragment"
+    android:background="@color/semi_transparency"
+    android:orientation="vertical"
+    >
+    <ImageButton
+        android:id="@+id/musicspitchclose"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:src="@drawable/closeallbottom"
+        android:background="@color/transparent"
+
+        />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/musicpitchrv"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+
+
+
+        />
+
+</LinearLayout>

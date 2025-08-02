@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:id="@+id/addplaylistmini"
+    >
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/black"
+
+        tools:context=".DialogFragment2">
+        <LinearLayout
+            android:id="@+id/miniplay"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+               android:layout_marginStart="42dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@color/transparent"
+                android:src="@drawable/playall"
+                />
+
+            <TextView
+                android:gravity="center"
+                android:id="@+id/miniplay44"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="13dp"
+                android:text="@string/play"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_marginTop="3dp"
+
+            android:id="@+id/dialogfavour44"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <ImageButton
+                android:layout_marginStart="42dp"
+
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@color/transparent"
+                android:src="@drawable/album"
+                />
+
+            <TextView
+                android:id="@+id/dialogfavour45"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/add_to_playlist"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginStart="13dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/miniringtone"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <ImageButton
+                android:layout_marginStart="42dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/round_notifications_active_24"
+                android:background="@color/transparent"
+                />
+
+            <TextView
+                android:gravity="center"
+                android:id="@+id/miniringtone44"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="13dp"
+                android:text="@string/set_ringtone"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:ellipsize="end"
+                android:maxLines="1"
+
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:id="@+id/minisharemusic"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <ImageButton
+                android:layout_marginStart="42dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+
+                android:src="@drawable/baseline_share_24"
+
+                android:background="@color/transparent"
+                />
+            <TextView
+                android:id="@+id/minisharemusic44"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:layout_marginStart="13dp"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/share"
+                android:textColor="@color/white"
+                android:gravity="center"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:id="@+id/musicdialogdeleteparentmini"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <ImageButton
+                android:layout_marginStart="42dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/cancel"
+                android:background="@color/transparent"
+                />
+            <TextView
+                android:layout_marginStart="13dp"
+                android:id="@+id/musicdialogdeleteparent22mini"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/delete222"
+                android:textColor="@color/white"
+                android:gravity="center"
+
+
+
+                />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/minidialogconverterapp"
+
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <TextView
+                android:id="@+id/minidialogconverterapp44"
+                android:background="@color/transparent"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/audio_converter"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:padding="6dp"
+                android:layout_marginStart="52dp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                />
+
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/minidialogmore"
+
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <TextView
+                android:id="@+id/minidialogmore44"
+                android:background="@color/transparent"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/more22"
+                android:textSize="16sp"
+               android:gravity="center"
+                android:layout_marginStart="52dp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+
+                />
+
+
+
+        </LinearLayout>
+
+
+
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025748654049",
+    "project_id": "musictoriginal",
+    "storage_bucket": "musictoriginal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025748654049:android:de161b06e7d026363264a0",
+        "android_client_info": {
+          "package_name": "com.example.musict"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBznfBOvUY2MKHSNzywIzlnOR5NgRinSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

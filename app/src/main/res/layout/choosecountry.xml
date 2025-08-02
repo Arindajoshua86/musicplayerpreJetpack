@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_marginTop="5dp"
+    android:background="@color/black"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:layout_marginStart="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/er"
+        android:textSize="16sp"
+        android:textColor="@color/deepgreen"
+
+
+        android:maxLines="4"
+
+
+        />
+
+
+
+    <TextView
+        android:text="@string/support_us"
+        android:background="@drawable/buttonbg3"
+        android:layout_marginTop="12dp"
+        android:paddingStart="113dp"
+        android:paddingTop="8dp"
+        android:id="@+id/supportme"
+        android:textColor="@color/white"
+        android:layout_width="300dp"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_height="40dp"
+
+        />
+
+</LinearLayout>

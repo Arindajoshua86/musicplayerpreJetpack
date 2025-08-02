@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:background="@color/semi_transparency"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ToBePlayedFragment"
+    android:id="@+id/videomoreoptionsplayer"
+    >
+    <include
+        layout="@layout/x2moreoptions"
+        />
+    <!-- convert to audio-->
+    <LinearLayout
+        android:layout_marginTop="1dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+        <ImageButton
+
+            android:id="@+id/optionconverttoaudio"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@color/transparent"
+            android:src="@drawable/round_audiotrack_24"
+
+            />
+
+        <TextView
+            android:textSize="15sp"
+            android:layout_marginStart="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="@string/convert_to_audio2"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:id="@+id/optionconverttoauditext"
+            />
+
+    </LinearLayout>
+    <!-- share-->
+    <LinearLayout
+        android:layout_marginTop="1dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+        <ImageButton
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:id="@+id/optionshare"
+            android:src="@drawable/round_ios_share_24"
+            android:background="@color/transparent"
+
+            />
+        <TextView
+            android:textSize="15sp"
+            android:layout_marginEnd="70dp"
+            android:layout_marginStart="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="Share"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:id="@+id/optionsharetext"
+            />
+
+    </LinearLayout>
+    <!-- cast-->
+    <LinearLayout
+        android:layout_marginTop="1dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+        <ImageButton
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:id="@+id/optioncast"
+            android:src="@drawable/outline_equalizer_24"
+            android:background="@color/transparent"
+
+            />
+        <TextView
+            android:textSize="15sp"
+            android:layout_marginEnd="50dp"
+            android:layout_marginStart="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="@string/cast"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:id="@+id/optioncasttext"
+            />
+
+    </LinearLayout>
+
+    <!-- file info-->
+    <LinearLayout
+        android:layout_marginTop="1dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+        <ImageButton
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:id="@+id/optioninfo"
+            android:src="@drawable/baseline_info_24"
+            android:background="@color/transparent"
+
+            />
+        <TextView
+            android:textSize="15sp"
+            android:layout_marginStart="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="@string/info"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:id="@+id/optioninfotext"
+            android:layout_marginEnd="84dp"
+            />
+
+    </LinearLayout>
+
+
+
+
+</LinearLayout>

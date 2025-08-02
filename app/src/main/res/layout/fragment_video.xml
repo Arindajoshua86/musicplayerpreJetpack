@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:id="@+id/contaner"
+        tools:context=".Music"
+        android:layout_marginTop="54dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+        <!-- video history-->
+        <LinearLayout
+            android:layout_marginStart="8dp"
+            android:visibility="visible"
+            android:id="@+id/lastplayedparent"
+            android:orientation="horizontal"
+
+            android:background="@color/black"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            >
+
+            <LinearLayout
+
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <include
+                    layout="@layout/horizontalliner"
+                    />
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:text="@string/last_history"
+                        android:background="@color/transparent"
+                        android:layout_width="match_parent"
+                        android:layout_height="34dp"
+                        android:textSize="16sp"
+                        android:textColor="@color/pale2"
+                        />
+
+                </LinearLayout>
+                <include
+                    layout="@layout/horizontalliner"
+                    />
+                <include
+                    layout="@layout/history_playing"
+                    />
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <include
+            layout="@layout/horizontalliner"
+            />
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_weight="5.28"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+            <com.google.android.material.tabs.TabLayout
+               android:background="@color/black"
+                app:tabIndicatorHeight="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:id="@+id/tablayout2"
+                app:tabIndicatorColor="@color/pale2"
+                app:tabTextColor="@color/white"
+                app:tabSelectedTextColor="@color/deepgreen"
+                app:tabMode="scrollable"
+                android:minWidth="60dp"
+
+
+                />
+            <androidx.viewpager2.widget.ViewPager2
+
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/viewpager2"
+
+
+
+                />
+
+
+        </LinearLayout>
+
+
+
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

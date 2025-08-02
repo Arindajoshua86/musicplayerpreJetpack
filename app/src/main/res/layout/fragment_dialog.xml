@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    >
+    <LinearLayout
+        android:id="@+id/dialogparent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/black"
+
+        tools:context=".DialogFragment2">
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="3dp"
+
+            android:gravity="center"
+            android:orientation="horizontal">
+
+
+            <ImageButton
+                android:paddingBottom="22dp"
+                android:layout_gravity="center"
+                android:background="@color/transparent"
+                android:id="@+id/closemreaudio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/round_minimize_24"
+
+
+                />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_marginTop="13dp"
+
+            android:id="@+id/dialogplay"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="45dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@color/transparent"
+                android:src="@drawable/playall"
+                />
+
+            <TextView
+               android:gravity="center"
+                android:layout_marginStart="13dp"
+                android:id="@+id/dialogplay22"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/play2"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:layout_marginTop="3dp"
+            android:id="@+id/dialogfavour"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="45dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@color/transparent"
+                android:src="@drawable/album"
+                />
+
+            <TextView
+                android:layout_marginStart="13dp"
+                android:gravity="center"
+                android:id="@+id/dialogfavour22"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/add_to_playlist"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:id="@+id/ringtone"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="45dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/round_notifications_active_24"
+                android:background="@color/transparent"
+                />
+
+            <TextView
+                android:gravity="center"
+                android:id="@+id/ringtone22"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/set_ringtone22"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:layout_marginStart="13dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:id="@+id/sharemusic"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="45dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/round_ios_share_24"
+                android:background="@color/transparent"
+                />
+            <TextView
+              android:layout_marginStart="13dp"
+                android:gravity="center"
+                android:id="@+id/sharemusic22"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/share2"
+                android:textColor="@color/white"
+
+                />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/musicdialogdeleteparent"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal">
+            <ImageButton
+                android:layout_marginStart="45dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@color/transparent"
+                android:src="@drawable/round_cancel_24"
+                />
+
+            <TextView
+                android:layout_marginStart="12dp"
+                android:id="@+id/musicdialogdeleteparent22"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/delete222"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+
+
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/dialogconverterapp"
+
+
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <TextView
+                android:gravity="center"
+                android:id="@+id/dialogconverterapp22"
+                android:background="@color/transparent"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/audio_converter2"
+                android:layout_marginStart="47dp"
+                android:textSize="16sp"
+
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                />
+
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/dialogmore"
+
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <TextView
+                android:gravity="center"
+                android:id="@+id/dialogmore22"
+                android:background="@color/transparent"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="@string/more22"
+                android:textSize="16sp"
+                android:padding="6dp"
+                android:layout_marginStart="47dp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                />
+
+
+
+        </LinearLayout>
+
+
+
+
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blackdoom"
+    >
+    <RelativeLayout
+        android:background="@drawable/bggg11"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.exoplayer2.ui.PlayerView
+            app:shutter_background_color="@color/blackdoom"
+            android:backgroundTint="@color/blackdoom"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/videoview"
+            android:background="@color/blackdoom"
+            app:use_controller="true"
+            app:resize_mode="fit"
+            app:controller_layout_id="@layout/originalcontrollers"
+            app:show_timeout="4000"
+            app:hide_on_touch="true"
+
+
+            />
+
+
+
+    </RelativeLayout>
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+
+
+
+

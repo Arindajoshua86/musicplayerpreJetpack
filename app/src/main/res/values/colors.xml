@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="purple_200">#0F0F13</color>
+    <color name="purple_500">#0F0F13</color>
+    <color name="bottomFragment">#0F0F13</color>
+    <color name="purple_700">#0F0F13</color>
+    <color name="teal_200">#0F0F13</color>
+    <color name="teal_700">#0F0F13</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#FFD700</color>
+    <color name="pale">#272729</color>
+    <color name="pale2">#4AD6E8</color>
+    <color name="blue">#E2FF00FF</color>
+    <color name="ble">#FF00FF</color>
+    <color name="b">#2C635C</color>
+    <color name="b2">#FFD700</color>
+    <color name="l">#8A014A08</color>
+    <color name="ll">#0F0F13</color>
+    <color name="m12">#8D9E7B</color>
+    <color name="green">#5D935F</color>
+    <color name="bottom">#79CE93D8</color>
+    <color name="whiter">#3D7CAE</color>
+    <color name="paleblack">#333333</color>
+    <color name="paleblack2">#10100F</color>
+    <color name="tab">#283230</color>
+    <color name="dd">#03EA63</color>
+
+    <color name="ii">#030A32</color>
+    <color name="ggg">#747679</color>
+    <color name="ggg2">#B8BBBF</color>
+    <color name="base">#018786</color>
+    <color name="plmm">#674378</color>
+    <color name="transparent">#0000</color>
+    <color name="dialog">#E8F5E9</color>
+    <color name="deepgreen">#05EA17</color>
+    <color name="play">#395F5D61</color>
+
+    <color name="man">#0FD3B8</color>
+    <color name="m13">#57747679</color>
+    <color name="m14">#D7000000</color>
+    <color name="c14">#BC0C3A0E</color>
+    <color name="bmm">#1EFF6D00</color>
+    <color name="transparent2">#1E4CAF50</color>
+    <color name="bbg3">#2700B8D4</color>
+    <color name="blackdoom2">#D00C1000</color>
+    <color name="ii2">#77030A32</color>
+    <color name="p36">#3E000000</color>
+    <color name="b36">#6A000000</color>
+    <color name="b40">#000000</color>
+    <color name="b41">#5E000000</color>
+
+    <color name="ligtgray">#5C6BC0</color>
+    <color name="saka">#FAD300</color>
+    <color name="seekbarback">#000000</color>
+    <color name="testgray">#DC1C1C1C</color>
+    <color name="icons">#FFECB3</color>
+    <color name="vb">#FFECB3</color>
+    <color name="vb2">#100313</color>
+    <color name="a">#242425</color>
+
+    <color name="deepgreen2">#5705EA17</color>
+    <color name="ble22">#C1E158E1</color>
+    <color name="b22">#59E3D06B</color>
+    <color name="b67">#BC2C0C59</color>
+    <color name="b68">#921A3D4C</color>
+    <color name="b72">#C9814110</color>
+    <color name="b73">#972E6309</color>
+
+    <color name="ownful">#4A000000</color>
+    <color name="blackdoom">#000000</color>
+    <color name="black">#0F0F13</color>
+    <color name="deepblack">#0F0F13</color>
+    <color name="cardviews">#212327</color>
+
+    <color name="blackdoom22">#34000000</color>
+    <color name="black22">#3C1B1C1E</color>
+    <color name="greenfavour">#03EA63</color>
+    <color name="gg">#A4000000</color>
+    <color name="ggbg">#00000000</color>
+    <color name="semi_transparency">#80000000</color>
+    <color name="semi_transparency2">#B9000000</color>
+    <color name="deepgreenoriginal">#03EA63</color>
+    <color name="hrcolor">#202020</color>
+
+
+
+
+
+</resources>

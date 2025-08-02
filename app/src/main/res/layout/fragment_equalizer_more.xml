@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    >
+    <LinearLayout
+        android:id="@+id/equalizermoreparent"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/black"
+
+        tools:context=".DialogFragment2">
+        <LinearLayout
+            android:id="@+id/equalizerreset"
+            android:background="@color/black"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+
+                android:text="Presets"
+                android:textColor="@color/b2"
+                android:textSize="17sp"
+                android:textStyle="bold"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:background="@color/black"
+            android:gravity="center"
+            android:id="@+id/equalizerhiphop"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
+                android:text="Hip Hop"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textStyle="bold"
+
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/equalizerrock"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="3dp"
+            android:background="@color/black"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:text="Rock"
+                android:textColor="@color/white"
+                android:textSize="17sp"
+                android:textStyle="bold"
+
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:background="@color/black"
+            android:gravity="center"
+            android:id="@+id/equalizerdance"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dance"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+
+                android:textSize="17sp"
+                android:layout_marginStart="3dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:background="@color/black"
+            android:gravity="center"
+            android:id="@+id/equalizerpop"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pop"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+
+                android:textSize="17sp"
+                android:layout_marginStart="3dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:background="@color/black"
+            android:gravity="center"
+            android:id="@+id/equalizerlatin"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jazz"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+
+                android:textSize="17sp"
+                android:layout_marginStart="3dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:background="@color/black"
+            android:gravity="center"
+            android:id="@+id/equalizermetal"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Folk"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+
+                android:textSize="17sp"
+                android:layout_marginStart="3dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:background="@color/black"
+            android:gravity="center"
+            android:id="@+id/equalizerclassic"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Classical"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+
+                android:textSize="17sp"
+                android:layout_marginStart="3dp"
+
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:background="@color/black"
+            android:gravity="center"
+            android:id="@+id/equalizerflat"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Flat"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+
+                android:textSize="17sp"
+                android:layout_marginStart="3dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:background="@color/black"
+            android:gravity="center"
+            android:id="@+id/equalizernormal"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Normal"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+
+                android:textSize="17sp"
+                android:layout_marginStart="3dp"
+
+                />
+        </LinearLayout>
+
+
+
+
+
+
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

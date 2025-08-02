@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/ownful"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    >
+    <LinearLayout
+        android:background="@color/transparent"
+        android:orientation="vertical"
+        android:id="@+id/playerviewoff"
+        android:visibility="gone"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <Button
+            android:id="@+id/backfromoff"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/go_back"
+            android:textAllCaps="false"
+            android:background="@drawable/buttonbg"
+
+
+            />
+
+
+
+    </LinearLayout>
+    <RelativeLayout
+        android:background="@color/transparent"
+
+        android:id="@+id/controllerhead"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <!-- swipes-->
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/leftswipe"
+            android:layout_width="300dp"
+            android:layout_height="match_parent"
+            android:background="@color/transparent"
+            android:layout_alignParentStart="true"
+
+            >
+
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/rightswipe"
+            android:layout_width="300dp"
+            android:layout_height="match_parent"
+            android:background="@color/transparent"
+            android:layout_alignParentEnd="true"
+
+            >
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/topInfoParent"
+            android:background="@color/transparent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_alignParentTop="true"
+
+
+
+            >
+
+            <ImageButton
+                android:paddingBottom="4dp"
+                android:layout_alignParentStart="true"
+                android:id="@+id/backvideo"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/baseline_arrow_back_24"
+                android:background="@color/transparent"
+
+
+                />
+
+            <TextView
+                android:gravity="center"
+
+                android:id="@+id/videotitlerrr"
+                android:layout_width="546dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:background="@color/transparent"
+                android:ellipsize="marquee"
+                android:focusable="true"
+                android:marqueeRepeatLimit="marquee_forever"
+                android:maxLines="2"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                />
+
+
+            <!-- tobeplayed fragment-->
+            <ImageButton
+                android:layout_marginTop="14dp"
+                android:layout_marginStart="8dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@color/transparent"
+                android:src="@drawable/tobeplayed"
+                android:id="@+id/tobeplayedfragment"
+
+
+                />
+            <!-- share-->
+            <ImageButton
+                android:layout_marginTop="14dp"
+                android:layout_marginStart="8dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@color/transparent"
+                android:src="@drawable/moreoptions"
+                android:id="@+id/moreoptionsforvideo"
+
+
+                />
+
+
+
+
+        </LinearLayout>
+        <!-- end of top-->
+        <!-- center controls-->
+
+        <!-- start of bottom-->
+
+        <RelativeLayout
+            android:id="@+id/seekBarParent"
+            android:layout_marginStart="2dp"
+            android:layout_marginBottom="84dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="8dp"
+            android:background="@color/transparent"
+            android:orientation="vertical"
+
+            android:layout_alignParentBottom="true">
+            <RelativeLayout
+                android:background="@color/transparent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                >
+
+                <TextView
+                    android:paddingTop="17dp"
+                    android:id="@+id/exoplayerposition"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+
+                    android:textColor="@color/white"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:text="@string/_00_00_00"
+
+
+                    />
+                <SeekBar
+                    android:paddingTop="16dp"
+                    android:layout_centerInParent="true"
+                    android:id="@+id/exoseekBar"
+                    android:layout_width="661dp"
+                    android:layout_height="wrap_content"
+                    android:progressTint="@color/white"
+                    android:thumbTint="@color/white"
+                    android:secondaryProgressTint="@color/white"
+                    android:progressBackgroundTint="@color/white"
+
+                    />
+                <TextView
+                    android:paddingTop="17dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:id="@+id/exoplayertotal"
+                    android:textSize="10sp"
+                    android:text="@string/_00_00_00"
+
+
+
+
+                    />
+
+
+            </RelativeLayout>
+
+
+        </RelativeLayout>
+
+        <!-- controllers -->
+        <LinearLayout
+            android:id="@+id/bottomControl"
+            android:background="@color/transparent"
+            android:layout_alignParentBottom="true"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+
+            >
+            <ImageButton
+                android:id="@+id/videofastbackward"
+                android:layout_width="71dp"
+                android:layout_height="71dp"
+                android:background="@color/transparent"
+                android:src="@drawable/fastbackward"
+                />
+            <ImageButton
+                android:layout_marginStart="3dp"
+                android:id="@+id/videoprev"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:background="@color/transparent"
+                android:src="@drawable/p"
+                />
+
+
+            <ImageButton
+                android:background="@color/transparent"
+                android:layout_marginStart="6dp"
+                android:id="@+id/exopause"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+
+                />
+
+
+            <ImageButton
+                android:id="@+id/videonext"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:layout_marginStart="6dp"
+                android:background="@color/transparent"
+                android:src="@drawable/pr" />
+            <ImageButton
+                android:layout_marginStart="6dp"
+                android:id="@+id/videofastforward"
+                android:layout_width="71dp"
+                android:layout_height="71dp"
+                android:background="@color/transparent"
+                android:src="@drawable/fastfoward"
+                />
+
+
+
+
+
+
+
+
+        </LinearLayout>
+        <!-- end of bottom-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_marginBottom="135dp"
+
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        app:layout_anchor="@+id/controllerhead"
+        app:layout_anchorGravity="center">
+        <!-- right controls-->
+        <LinearLayout
+            android:layout_marginStart="12dp"
+            android:id="@+id/videorightparent"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentStart="true"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <!-- audio-->
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@color/transparent"
+                android:gravity="center"
+                android:orientation="vertical"
+
+                >
+
+                <ImageButton
+
+                    android:id="@+id/mutevideo"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:background="@drawable/bggg11"
+                    android:src="@drawable/round_volume_mute_24"
+
+
+                    />
+
+                <ImageButton
+                    android:id="@+id/mutevideooff"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:background="@drawable/bggg11"
+                    android:src="@drawable/round_volume_down_24"
+                    android:visibility="gone"
+
+
+                    />
+
+
+            </RelativeLayout>
+            <!-- lock and unlock-->
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@color/transparent"
+                android:gravity="center"
+                android:orientation="vertical"
+
+                >
+
+                <ImageButton
+                    android:id="@+id/videolock"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:background="@drawable/bggg11"
+                    android:src="@drawable/lockorientation" />
+
+                <ImageButton
+                    android:id="@+id/videounlock"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:background="@drawable/bggg11"
+                    android:src="@drawable/locked"
+                    android:visibility="gone" />
+
+            </RelativeLayout>
+            <!-- speed-->
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@color/transparent"
+                android:gravity="center"
+                android:orientation="vertical"
+
+                >
+
+                <ImageButton
+                    android:id="@+id/videospeed"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:background="@drawable/bggg11"
+                    android:paddingTop="6dp"
+                    android:src="@drawable/speed"
+
+                    />
+
+                <TextView
+                    android:id="@+id/videospeedrate"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/bggg11"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+
+                    android:visibility="gone"
+
+                    />
+
+
+            </RelativeLayout>
+
+
+        </LinearLayout>
+        <!-- center volume brihtness controls -->
+        <LinearLayout
+            android:id="@+id/videoSoundParent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="@drawable/bggg11"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <include layout="@layout/videovolumeman" />
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/videoBrightnessParent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:background="@drawable/bggg11"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <include layout="@layout/videobrightnessman" />
+
+
+        </LinearLayout>
+        <!-- left controlls-->
+        <LinearLayout
+            android:id="@+id/videoleftParent"
+            android:layout_width="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:layout_height="match_parent"
+            android:layout_alignParentEnd="true"
+            android:gravity="center"
+            android:orientation="vertical">
+            <!-- fullscreen fit screen-->
+            <RelativeLayout
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp">
+
+                <ImageButton
+                    android:id="@+id/videofill"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:background="@drawable/bggg11"
+                    android:src="@drawable/round_fit_screen_24"
+
+                    />
+
+                <TextView
+                    android:id="@+id/videofit"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/bggg11"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:textColor="@color/deepgreenoriginal"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+
+                    />
+
+            </RelativeLayout>
+            <!-- pip -->
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@color/transparent"
+                android:gravity="center"
+                android:orientation="vertical"
+
+                >
+
+                <ImageButton
+                    android:id="@+id/pip"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:layout_centerInParent="true"
+                    android:background="@drawable/bggg11"
+                    android:src="@drawable/round_picture_in_picture_24"
+
+                    />
+
+
+            </RelativeLayout>
+            <!--pitch -->
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@color/transparent"
+                android:gravity="center"
+                android:orientation="vertical"
+
+                >
+
+                <ImageButton
+                    android:id="@+id/videopitch"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:background="@drawable/bggg11"
+                    android:paddingTop="6dp"
+                    android:src="@drawable/pitch"
+
+                    />
+
+                <TextView
+                    android:id="@+id/videopitchrate"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:background="@drawable/bggg11"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+
+                    android:visibility="gone"
+
+                    />
+
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

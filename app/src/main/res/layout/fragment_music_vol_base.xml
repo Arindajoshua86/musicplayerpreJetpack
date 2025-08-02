@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".MusicSpeedFragment"
+    android:background="@color/semi_transparency2"
+    android:orientation="vertical"
+    >
+    <ImageButton
+        android:id="@+id/masterbaseclose"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:src="@drawable/closeallbottom"
+        android:background="@color/transparent"
+
+        />
+    <TextView
+        android:id="@+id/minivolumelevel"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volume"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="14sp"
+
+
+        />
+    <SeekBar
+        android:layout_marginTop="22dp"
+        android:id="@+id/mastervolumeseekBar"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:progressDrawable="@drawable/custom_progress"
+        android:thumb="@drawable/custom_thumb"
+        android:layout_gravity="center" />
+    <!-- round base-->
+    <TextView
+        android:id="@+id/roundbasemini"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Round Base"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="14sp"
+
+
+        />
+    <SeekBar
+        android:layout_marginTop="9dp"
+        android:id="@+id/masterbaseseekBar"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:progressDrawable="@drawable/custom_progress"
+        android:thumb="@drawable/custom_thumb"
+        android:layout_gravity="center" />
+
+
+
+
+</LinearLayout>

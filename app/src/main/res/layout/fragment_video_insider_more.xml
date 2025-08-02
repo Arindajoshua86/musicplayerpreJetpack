@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    >
+    <LinearLayout
+        android:id="@+id/vmvideoparent"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/black"
+        tools:context=".DialogFragment2">
+        <LinearLayout
+
+            android:id="@+id/vmvideodialogplay"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="144dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+
+                android:src="@drawable/playall"
+                android:background="@color/transparent"
+                />
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="@string/play444"
+                android:textColor="@color/white"
+                android:layout_marginTop="18dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:id="@+id/folderdialogrename"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="144dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/round_drive_file_rename_outline_24"
+                android:background="@color/transparent"
+                />
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="Rename"
+                android:textColor="@color/white"
+                android:layout_marginTop="18dp"
+
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/vmvideodialogsharemusic"
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:layout_width="50dp"
+
+                android:layout_height="50dp"
+                android:layout_marginStart="144dp"
+
+                android:background="@color/transparent"
+                android:src="@drawable/round_ios_share_24" />
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="@string/share44"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/vmvideodialogdeleteimg"
+
+            android:layout_marginTop="3dp"
+
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="144dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+
+                android:src="@drawable/sharp_delete_24"
+                android:background="@color/transparent"
+                />
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/delete222"
+                android:textColor="@color/white"
+                android:layout_marginTop="18dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+
+            android:id="@+id/vmvideodialogconverter"
+
+            android:layout_marginTop="3dp"
+
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="144dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+
+                android:src="@drawable/round_audiotrack_24"
+                android:background="@color/transparent"
+                />
+            <TextView
+
+
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/convert_to_audio"
+                android:textColor="@color/white"
+                android:layout_marginTop="14dp"
+
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/vmvideodialogmore"
+            android:layout_marginTop="3dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:layout_marginStart="144dp"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+
+                android:src="@drawable/baseline_info_24"
+                android:background="@color/transparent"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/more4"
+                android:textColor="@color/white"
+                android:layout_marginTop="14dp"
+
+                />
+        </LinearLayout>
+
+
+
+
+
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:background="@color/black"
+    android:gravity="center"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="150dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/transparent"
+            >
+            <ImageView
+                android:layout_alignParentEnd="true"
+                android:id="@+id/notificationimg"
+                android:layout_width="310dp"
+                android:layout_height="150dp"
+                android:src="@drawable/m2"
+                android:alpha="0.4"
+
+
+                />
+            <LinearLayout
+
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                >
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_marginTop="3dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="10dp"
+
+                    >
+                    <TextView
+                        android:textColor="@color/white"
+                        android:id="@+id/notificationtitle"
+                        android:layout_width="0dp"
+                        android:layout_weight="2"
+                        android:layout_height="match_parent"
+                        android:textSize="14sp"
+                        android:maxLines="3"
+                        android:ellipsize="end"
+
+                        />
+                    <TextView
+                        android:textStyle="bold"
+                        android:layout_marginStart="2dp"
+                        android:id="@+id/notificationduration"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.48"
+                        android:layout_height="match_parent"
+                        android:textColor="@color/white"
+                        android:gravity="center"
+                        android:textSize="11sp"
+                        android:maxLines="1"
+
+
+
+                        />
+                    <TextView
+                        android:fontFamily="@font/protest"
+                        android:id="@+id/notificationartist"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="match_parent"
+                        android:textSize="12sp"
+                        android:textColor="@color/b2"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:gravity="center"
+
+
+                        />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                   >
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp">
+                        <LinearLayout
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent">
+                            <LinearLayout
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent">
+                                <RelativeLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    >
+                                    <TextView
+                                        android:layout_centerInParent="true"
+
+                                        android:id="@+id/notificationpitchlevel"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="match_parent"
+                                        android:textSize="12sp"
+                                        android:textColor="@color/b2"
+                                        android:ellipsize="end"
+                                        android:maxLines="1"
+                                        android:gravity="center"
+                                        android:textStyle="bold"
+
+
+                                        />
+                                    <ImageButton
+                                        android:layout_marginStart="1dp"
+                                        android:layout_alignParentStart="true"
+                                        android:id="@+id/notificationpitchminus"
+                                        android:background="@color/transparent"
+                                        android:src="@drawable/notipitch"
+                                        android:layout_width="50dp"
+                                        android:layout_height="match_parent"
+                                        />
+                                    <ImageButton
+                                        android:layout_alignParentEnd="true"
+                                        android:id="@+id/notificationpitchadd"
+                                        android:background="@color/transparent"
+                                        android:src="@drawable/notipitchadd"
+                                        android:layout_width="50dp"
+                                        android:layout_height="match_parent"
+                                        />
+                                </RelativeLayout>
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent">
+                                <RelativeLayout
+                                    android:orientation="horizontal"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:layout_marginStart="18dp"
+                                    >
+                                    <ImageButton
+                                        android:layout_alignParentStart="true"
+                                        android:layout_marginStart="2dp"
+                                        android:id="@+id/notificationshuffle"
+                                        android:background="@color/transparent"
+                                        android:layout_width="50dp"
+                                        android:layout_height="match_parent"
+                                        />
+                                    <ImageButton
+                                        android:layout_alignParentEnd="true"
+                                        android:layout_marginStart="2dp"
+                                        android:id="@+id/notificationrepeat"
+                                        android:background="@color/transparent"
+                                        android:layout_width="50dp"
+                                        android:layout_height="match_parent"
+                                        />
+
+                                </RelativeLayout>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_weight="0.46"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent">
+                            <RelativeLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent">
+                                <TextView
+
+                                    android:layout_alignParentStart="true"
+                                    android:textStyle="bold"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:textSize="12sp"
+                                    android:textColor="@color/pale2"
+                                    android:layout_marginStart="5dp"
+                                    android:gravity="center"
+                                    android:id="@+id/notificationstarttime"
+
+                                    />
+                                <TextView
+
+                                    android:textStyle="bold"
+                                    android:layout_marginEnd="18dp"
+                                    android:id="@+id/notificationmimetype"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:textColor="@color/b2"
+                                    android:gravity="center"
+                                    android:textSize="11sp"
+                                    android:maxLines="1"
+                                    android:layout_alignParentEnd="true"
+
+
+
+                                    />
+                            </RelativeLayout>
+
+
+                        </LinearLayout>
+
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+                        <LinearLayout
+                            android:layout_weight="0.6"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent">
+                            <RelativeLayout
+
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent">
+                                <ImageButton
+                                    android:layout_alignParentStart="true"
+                                    android:id="@+id/notificationprev"
+                                    android:background="@color/transparent"
+                                    android:src="@drawable/notiprev"
+                                    android:layout_width="50dp"
+                                    android:layout_height="match_parent"
+                                    />
+                                <ImageButton
+                                    android:layout_centerInParent="true"
+                                    android:src="@drawable/notiplay"
+                                    android:id="@+id/notificationplaypause"
+                                    android:layout_width="50dp"
+                                    android:layout_height="match_parent"
+                                    android:background="@color/transparent"
+                                    />
+
+                                <ImageButton
+                                    android:layout_alignParentEnd="true"
+                                    android:id="@+id/notificationnext"
+                                    android:layout_width="50dp"
+                                    android:layout_height="match_parent"
+                                    android:background="@color/transparent"
+                                    android:src="@drawable/notinext"
+                                    tools:ignore="SpeakableTextPresentCheck" />
+
+                            </RelativeLayout>
+
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_weight="1"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent">
+
+
+                            <LinearLayout
+                                android:layout_weight="0.86"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent">
+                                <RelativeLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent">
+                                    <ImageButton
+                                        android:layout_alignParentStart="true"
+                                        android:layout_marginStart="4dp"
+                                        android:id="@+id/notificationbackwardv"
+                                        android:background="@color/transparent"
+                                        android:src="@drawable/notibackward"
+                                        android:layout_width="50dp"
+                                        android:layout_height="match_parent"
+                                        />
+                                    <ImageButton
+                                        android:layout_alignParentEnd="true"
+                                        android:layout_marginEnd="4dp"
+                                        android:id="@+id/notificationforward"
+                                        android:background="@color/transparent"
+                                        android:src="@drawable/notiforward"
+                                        android:layout_width="50dp"
+                                        android:layout_height="match_parent"
+                                        />
+
+                                </RelativeLayout>
+
+
+                            </LinearLayout>
+                            <LinearLayout
+                                android:layout_weight="1"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent">
+                                <RelativeLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    >
+                                    <TextView
+                                        android:layout_centerInParent="true"
+
+                                        android:id="@+id/notificationspeedlevel"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="match_parent"
+                                        android:textSize="12sp"
+                                        android:textColor="@color/ble"
+                                        android:ellipsize="end"
+                                        android:maxLines="1"
+                                        android:gravity="center"
+                                        android:textStyle="bold"
+
+
+                                        />
+                                    <ImageButton
+                                        android:layout_marginStart="1dp"
+                                        android:layout_alignParentStart="true"
+                                        android:id="@+id/notificationspeedminus"
+                                        android:background="@color/transparent"
+                                        android:src="@drawable/notispeedminus"
+                                        android:layout_width="50dp"
+                                        android:layout_height="match_parent"
+                                        />
+                                    <ImageButton
+                                        android:layout_alignParentEnd="true"
+                                        android:id="@+id/notificationspeedadd"
+                                        android:background="@color/transparent"
+                                        android:src="@drawable/notispeedadd"
+                                        android:layout_width="50dp"
+                                        android:layout_height="match_parent"
+                                        />
+                                </RelativeLayout>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+
+
+                    </LinearLayout>
+
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+
+
+</LinearLayout>

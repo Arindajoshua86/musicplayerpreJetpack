@@ -1,0 +1,48 @@
+
+
+<!-- res/drawable/play_pause_icon.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Circle Background -->
+    <path android:fillColor="#4A00CFE7"
+
+        android:pathData="M 50,0 A 50,50 0 1,0 50,100 A 50,50 0 1,0 50,0"
+        />
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M 35,30 L 55,50 L 35,70 Z"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="8"
+        android:strokeLineJoin="round"
+
+
+        />
+    <path
+        android:strokeLineJoin="round"
+        android:strokeWidth="9"
+        android:strokeColor="#CAC729"
+        android:fillColor="#CAC729"
+        android:pathData="M 60,30 L 65,30 L 65,70 L 60,70 Z"
+
+
+        />
+
+    <path
+        android:strokeLineJoin="round"
+        android:strokeWidth="9"
+        android:strokeColor="#CAC729"
+
+        android:fillColor="#CAC729"
+        android:pathData="M 75,30 L 80,30 L 80,70 L 75,70 Z"
+
+
+        />
+
+
+
+
+</vector>

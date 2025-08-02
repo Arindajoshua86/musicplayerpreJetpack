@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="78dp"
+    android:background="@color/black"
+    >
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <include
+            layout="@layout/horizontalliner"
+            />
+        <!-- parent for playlist items-->
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+
+            android:orientation="vertical"
+
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="2.2"
+                android:orientation="horizontal"
+                >
+                <LinearLayout
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="0.2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    >
+                    <TextView
+                        android:gravity="center"
+
+                        android:id="@+id/playsong_id"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:textColor="@color/white"
+
+
+
+
+                        />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1.5"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:layout_marginStart="4dp"
+                        android:textStyle="bold"
+
+                        android:id="@+id/playsongName"
+                        android:maxLines="3"
+                        android:ellipsize="end"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:textColor="@color/white"
+                        />
+
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+
+
+
+
+
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    >
+                    <!---  item one -->
+                    <LinearLayout
+                        android:gravity="center"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="match_parent">
+                        <TextView
+                            android:layout_marginStart="4dp"
+
+                            android:id="@+id/playsong_artist"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:textColor="@color/ggg2"
+                            android:singleLine="true"
+                            android:gravity="center"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+
+
+                            />
+
+                    </LinearLayout>
+                    <!---  item two -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="match_parent"
+                        android:gravity="center">
+
+                        <TextView
+
+                            android:id="@+id/playduration"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:textColor="@color/ggg2"
+                            android:singleLine="true"
+                            android:gravity="center"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            />
+
+
+
+                    </LinearLayout>
+                    <!---  item three -->
+                    <LinearLayout
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        >
+                        <TextView
+
+                            android:id="@+id/playsize"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:textColor="@color/ggg2"
+                            android:singleLine="true"
+                            android:gravity="center"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+
+
+                            />
+
+                    </LinearLayout>
+                    <!---  item three -->
+                    <LinearLayout
+                        android:layout_marginEnd="5dp"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.5">
+                        <ImageButton
+
+                            android:background="@color/black"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/more"
+                            android:id="@+id/playlistmore"
+                            />
+
+                    </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+                </LinearLayout>
+
+
+
+
+
+
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+

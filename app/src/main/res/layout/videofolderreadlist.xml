@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="120dp"
+    android:layout_marginTop="4dp"
+
+
+    >
+    <LinearLayout
+        android:id="@+id/linearparentfolder"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:background="@color/black"
+        android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout
+             android:layout_width="197dp"
+            android:layout_height="match_parent"
+            >
+
+            <ImageView
+                app:layout_constraintVertical_bias="0.0"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:id="@+id/videoinfolderimg"
+                android:layout_width="197dp"
+                android:layout_height="match_parent"
+                android:cropToPadding="true"
+
+                />
+
+
+            <LinearLayout
+                android:layout_marginEnd="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:layout_marginBottom="4dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <TextView
+
+
+                    android:paddingStart="10dp"
+                    android:paddingTop="3dp"
+
+                    android:background="@drawable/buttonbgcdd2"
+                    android:id="@+id/videoinfoldervideoDuration"
+                    android:layout_width="54dp"
+                    android:layout_height="20dp"
+                    android:textColor="@color/white"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="2dp"
+
+
+
+
+                    />
+
+            </LinearLayout>
+
+
+
+
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+
+                >
+                <androidx.cardview.widget.CardView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/black"
+                    app:cardElevation="17dp"
+                    app:cardCornerRadius="0.5dp"
+                    android:layout_marginStart="14dp"
+
+
+                    >
+
+
+
+                </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+
+
+
+
+        <LinearLayout
+
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <TextView
+                    android:gravity="center"
+                    android:id="@+id/videoinfoldervideotitle"
+                    android:maxLines="4"
+                    android:ellipsize="end"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+
+                    />
+
+
+
+
+            </LinearLayout>
+
+            <RelativeLayout
+
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_marginTop="9dp"
+                    android:id="@+id/videoinfoldervideoresolution"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginStart="4dp"
+                    android:padding="5dp"
+                    android:textColor="@color/ggg"
+                    android:textSize="11sp"
+
+
+                    />
+                <RelativeLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    >
+
+                    <TextView
+
+                        android:id="@+id/videoinfoldervideosize"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/ggg"
+                        android:padding="5dp"
+                        android:textSize="11sp"
+                        />
+
+                    <TextView
+                        android:layout_marginStart="53dp"
+                        android:id="@+id/ideoinfoldervideomimetype"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/ggg"
+                        android:padding="5dp"
+                        android:textSize="11sp"
+                        />
+
+
+
+                </RelativeLayout>
+
+
+
+                <ImageButton
+                    android:layout_marginEnd="6dp"
+                    android:layout_alignParentEnd="true"
+                    android:background="@color/black"
+                    android:layout_width="40dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/more"
+                    android:id="@+id/videoinfoldervideomoreoptions"
+
+
+                    />
+
+
+
+            </RelativeLayout>
+
+
+        </LinearLayout>
+
+
+
+
+
+
+
+
+
+
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

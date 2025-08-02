@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    >
+    <item
+        android:id="@+id/musicplayingequalizer"
+        android:icon="@drawable/outline_equalizer_24"
+        android:title="@string/more33"
+        app:showAsAction="always"
+
+        />
+    <item
+        android:id="@+id/musicplayingrepeat"
+        android:icon="@drawable/round_repeat_24all"
+        android:title="@string/share33"
+        app:showAsAction="always"
+
+
+        />
+
+
+    <item
+        android:id="@+id/musicplayingshare"
+        android:icon="@drawable/baseline_share_24"
+        android:title="@string/share33"
+        app:showAsAction="always"
+
+
+
+        />
+    <item
+        android:id="@+id/musicplayingshuffle"
+        android:icon="@drawable/round_shuffle_24"
+        android:title="@string/share33"
+        app:showAsAction="always"
+
+        />
+    <item
+        android:id="@+id/musicplayingmore"
+        android:icon="@drawable/playermore"
+        android:title="@string/more33"
+        app:showAsAction="always"
+
+        />
+
+</menu>

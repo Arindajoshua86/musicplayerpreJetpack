@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+
+        android:id="@+id/music"
+        android:icon="@drawable/round_music_note_24"
+        android:title="@string/music"
+        
+        />
+
+    <item
+        android:id="@+id/video"
+        android:icon="@drawable/vide24"
+        android:title="@string/videos"
+
+
+
+
+        />
+    <item
+        android:id="@+id/allRecorder"
+        android:icon="@drawable/round_stream_24"
+        android:title="Stream"
+        />
+    <item
+        android:id="@+id/downloaderFragment"
+        android:icon="@drawable/recod"
+        android:title="@string/download2"
+
+
+        />
+
+</menu>

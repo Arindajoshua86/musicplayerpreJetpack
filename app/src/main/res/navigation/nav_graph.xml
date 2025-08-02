@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/music">
+
+    <fragment
+        android:id="@+id/listFragment2"
+        android:name="com.example.musict.ListFragment"
+        android:label="All songs"
+        tools:layout="@layout/fragment_list" >
+
+        <action
+            android:id="@+id/action_listFragment2_to_playlistFragment2"
+            app:destination="@id/playlistFragment2" />
+        <action
+            android:id="@+id/action_listFragment2_to_downloaderFragment"
+            app:destination="@id/downloaderFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/music"
+        android:name="com.example.musict.Music"
+        android:label="Music"
+        tools:layout="@layout/fragment_music2" />
+    <fragment
+        android:id="@+id/video"
+        android:name="com.example.musict.Video"
+        android:label="Videos"
+        tools:layout="@layout/fragment_video" />
+    <fragment
+        android:id="@+id/albumFragment"
+        android:name="com.example.musict.AlbumFragment"
+        android:label="Folders"
+        tools:layout="@layout/fragment_folder" />
+    <fragment
+        android:id="@+id/allRecorder"
+        android:name="com.example.musict.StreamingParentFragment"
+        android:label="Stream"
+        tools:layout="@layout/fragment_all_recorder"
+        />
+    <fragment
+        android:id="@+id/downloaderFragment"
+        android:name="com.example.musict.RecorderParentFragment"
+        android:label="Record"
+        tools:layout="@layout/downloderrealmain" />
+    <fragment
+        android:id="@+id/playlistFragment2"
+        android:name="com.example.musict.PlaylistFragment"
+        android:label="fragment_playlist"
+         >
+        <action
+            android:id="@+id/action_playlistFragment2_to_listFragment2"
+            app:destination="@id/listFragment2" />
+    </fragment>
+</navigation>
